@@ -1,0 +1,48 @@
+
+# Virtual environment
+venv/
+.venv/
+
+# API keys and credentials
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE settings
+.vscode/
+.idea/
+
+# Generated FAISS index
+data/faiss/
+
+# Temporary files
+*.log
+*.tmp
+*.lock
+~$*.xlsx
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Runtime-generated customer data
+data/carts.xlsx
+data/tickets.xlsx
+data/returns.xlsx
+
+# Excel temporary files
+~$*.xlsx
+
+# File locking
+*.lock
+
+# Personal voice recordings and temporary audio files
+assets/audio/
+portal_page_backup/

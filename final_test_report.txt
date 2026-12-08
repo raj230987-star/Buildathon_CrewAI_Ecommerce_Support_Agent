@@ -1,0 +1,16 @@
+PASS: Python syntax
+PASS: All 11 frontend renderers import
+PASS: Excel database integrity
+PASS: Backend health and dry-run mode
+PASS: Customer records
+PASS: Product catalogue and search
+PASS: Orders and cross-customer isolation
+PASS: Cart arithmetic and ownership
+PASS: Support ticket ownership
+PASS: Return request ownership
+PASS: FAQ retrieval
+PASS: AI order route
+PASS: AI support route
+PASS: AI combined route
+TOTAL: 14 | PASSED: 14 | FAILED: 0
+Manual only: browser navigation, microphone/transcription, ticket and return mutations, email escalation. No live email or payment tested.

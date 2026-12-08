@@ -1,0 +1,59 @@
+
+# =====================================================
+# SHOPSPHERE - STREAMLIT CONFIGURATION
+# =====================================================
+
+[theme]
+
+base = "dark"
+
+primaryColor = "#8B5CF6"
+
+backgroundColor = "#090E1C"
+
+secondaryBackgroundColor = "#111A30"
+
+textColor = "#E9EFFF"
+
+font = "sans serif"
+
+
+# =====================================================
+# SERVER CONFIGURATION
+# =====================================================
+
+[server]
+
+address = "127.0.0.1"
+
+port = 8501
+
+headless = true
+
+enableCORS = true
+
+enableXsrfProtection = true
+
+maxUploadSize = 25
+
+runOnSave = true
+
+
+# =====================================================
+# BROWSER CONFIGURATION
+# =====================================================
+
+[browser]
+
+gatherUsageStats = false
+
+
+# =====================================================
+# CLIENT CONFIGURATION
+# =====================================================
+
+[client]
+
+toolbarMode = "minimal"
+
+showErrorDetails = "none"
